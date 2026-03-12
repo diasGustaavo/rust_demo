@@ -1,0 +1,114 @@
+{
+  "policy": {
+    "allowed": [
+      "MIT",
+      "Apache-2.0",
+      "BSD-2-Clause",
+      "BSD-3-Clause",
+      "ISC",
+      "Unlicense",
+      "Zlib",
+      "MIT OR Apache-2.0"
+    ],
+    "denied": [
+      "GPL-2.0",
+      "GPL-3.0",
+      "AGPL-3.0",
+      "SSPL-1.0",
+      "EUPL-1.2",
+      "CC-BY-SA-4.0"
+    ]
+  },
+  "target": [
+    {
+      "name": "serde",
+      "version": "1.0.228",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "tokio",
+      "version": "1.50.0",
+      "license": "MIT"
+    },
+    {
+      "name": "axum",
+      "version": "0.8.8",
+      "license": "MIT"
+    },
+    {
+      "name": "hyper",
+      "version": "1.8.1",
+      "license": "MIT"
+    },
+    {
+      "name": "reqwest",
+      "version": "0.12.15",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "openssl",
+      "version": "0.10.72",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "log4rs",
+      "version": "1.3.0",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "readline",
+      "version": "8.2.0",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "ghostscript",
+      "version": "10.03.0",
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "mysql-connector",
+      "version": "9.2.0",
+      "license": "GPL-2.0"
+    },
+    {
+      "name": "ffmpeg-sys",
+      "version": "6.1.0",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "qt-bindings",
+      "version": "6.7.0",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "zlib-ng",
+      "version": "2.2.4",
+      "license": "Zlib"
+    },
+    {
+      "name": "ring",
+      "version": "0.17.14",
+      "license": "ISC"
+    },
+    {
+      "name": "mongodb-driver",
+      "version": "3.2.0",
+      "license": "SSPL-1.0"
+    },
+    {
+      "name": "cdylib-utils",
+      "version": "0.4.1",
+      "license": "LGPL-3.0"
+    },
+    {
+      "name": "font-awesome-icons",
+      "version": "6.7.2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "elastic-apm-agent",
+      "version": "1.47.0",
+      "license": "Elastic-2.0"
+    }
+  ]
+}
